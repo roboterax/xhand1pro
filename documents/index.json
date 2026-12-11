@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "spec-cn",
+    "base": "spec",
+    "title": "XHAND 1 Pro 短版SPEC",
+    "category": "spec",
+    "lang": "中文",
+    "updated": "2026-12-03",
+    "revision": 1003,
+    "nav_title": "Short SPEC"
+  },
+  {
+    "slug": "spec-en",
+    "base": "spec",
+    "title": "XHAND 1 Pro Short SPEC_EN",
+    "category": "spec",
+    "lang": "EN",
+    "updated": "2026-11-27",
+    "revision": 89,
+    "nav_title": "Short SPEC"
+  },
+  {
+    "slug": "faq",
+    "base": "faq",
+    "title": "Xhand 1 Pro FAQ",
+    "category": "faq",
+    "lang": "中文",
+    "updated": "2026-12-02",
+    "revision": 329,
+    "nav_title": "FAQ"
+  },
+  {
+    "slug": "tactile-sensor",
+    "base": "tactile-sensor",
+    "title": "XHAND 1 Pro触觉传感器说明文档",
+    "category": "application",
+    "lang": "中文",
+    "updated": "2026-12-03",
+    "revision": 788,
+    "nav_title": "Tactile sensor guide"
+  },
+  {
+    "slug": "faq-en",
+    "base": "faq",
+    "title": "XHAND 1 Pro FAQ (EN)",
+    "category": "faq",
+    "lang": "EN",
+    "updated": "2026-12-02",
+    "revision": 5,
+    "nav_title": "FAQ"
+  },
+  {
+    "slug": "tactile-sensor-en",
+    "base": "tactile-sensor",
+    "title": "XHAND 1 Pro Tactile Sensor Guide",
+    "category": "application",
+    "lang": "EN",
+    "updated": "2026-12-03",
+    "revision": 62,
+    "nav_title": "Tactile sensor guide"
+  },
+  {
+    "slug": "inhand-rotation",
+    "base": "inhand-rotation",
+    "title": "XHand1 Pro 灵巧手 · 手内物体旋转",
+    "category": "research",
+    "lang": "中文",
+    "updated": "2026-08-07",
+    "revision": 53,
+    "nav_title": "RL in-hand rotation (sim-to-real)"
+  },
+  {
+    "slug": "inhand-rotation-en",
+    "base": "inhand-rotation",
+    "title": "XHAND1 Pro · In-Hand Object Rotation",
+    "category": "research",
+    "lang": "EN",
+    "updated": "2026-11-30",
+    "revision": 12,
+    "nav_title": "RL in-hand rotation (sim-to-real)"
+  },
+  {
+    "slug": "flange-drawings-en",
+    "base": "flange-drawings",
+    "title": "Flange & mounting drawings",
+    "category": "download",
+    "lang": "EN",
+    "updated": "2026-12-01",
+    "revision": null,
+    "nav_title": "Flange & mounting drawings"
+  },
+  {
+    "slug": "flange-drawings",
+    "base": "flange-drawings",
+    "title": "法兰与安装图纸",
+    "category": "download",
+    "lang": "中文",
+    "updated": "2026-12-01",
+    "revision": null,
+    "nav_title": "Flange & mounting drawings"
+  },
+  {
+    "slug": "tactile-firmware-en",
+    "base": "tactile-firmware",
+    "title": "XHAND1 Pro Tactile Sensor Firmware Update",
+    "category": "application",
+    "lang": "EN",
+    "updated": "2026-12-10",
+    "revision": null,
+    "nav_title": "Tactile firmware update"
+  },
+  {
+    "slug": "tactile-firmware",
+    "base": "tactile-firmware",
+    "title": "XHAND1 Pro 触觉传感器固件升级",
+    "category": "application",
+    "lang": "中文",
+    "updated": "2026-12-10",
+    "revision": null,
+    "nav_title": "Tactile firmware update"
+  }
+]

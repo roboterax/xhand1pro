@@ -1,0 +1,74 @@
+{
+  "org": "roboterax",
+  "repo": "xhand1pro",
+  "title": "XHAND1 Pro · RobotEra",
+  "lang": "en",
+  "index_label": "README.md",
+  "header_links": [
+    [
+      "Documents",
+      "index.html#documentation"
+    ],
+    [
+      "Downloads",
+      "downloads.html"
+    ],
+    [
+      "SDK manual",
+      "https://docs.cloud.robotera.com/en/manuals/XHAND-1-Pro/v1.0/"
+    ],
+    [
+      "GitHub",
+      "https://github.com/roboterax/xhand1pro"
+    ]
+  ],
+  "about": {
+    "description": "21-DoF fully backdrivable dexterous hand with full-palm tactile sensing and proximity detection.",
+    "links": [
+      [
+        "SDK & developer manual",
+        "https://docs.cloud.robotera.com/en/manuals/XHAND-1-Pro/v1.0/"
+      ],
+      [
+        "Downloads (URDF · datasheet · CAD)",
+        "downloads.html"
+      ],
+      [
+        "Purchase inquiry",
+        "https://www.robotera.com/en/#/purchase"
+      ],
+      [
+        "robotera.com",
+        "https://www.robotera.com/"
+      ]
+    ],
+    "topics": [
+      "dexterous-hand",
+      "robotics",
+      "tactile-sensing",
+      "urdf",
+      "isaac-lab",
+      "teleoperation"
+    ]
+  },
+  "category_order": [
+    "spec",
+    "manual",
+    "faq",
+    "application",
+    "research",
+    "download"
+  ],
+  "category_names": {
+    "spec": "Specifications",
+    "manual": "Product manual",
+    "faq": "FAQ",
+    "application": "Application guides",
+    "research": "Research",
+    "download": "Downloads"
+  },
+  "sibling_sites": {
+    "xhand1": "https://roboterax.github.io/xhand1/"
+  },
+  "footer": "Beijing Xingdongjiyuan Co. Ltd. (RobotEra) · Documentation © RobotEra"
+}
