@@ -36,7 +36,7 @@
     "category": "application",
     "lang": "中文",
     "updated": "2026-12-03",
-    "revision": 788,
+    "revision": 818,
     "nav_title": "Tactile sensor guide"
   },
   {
@@ -56,7 +56,7 @@
     "category": "application",
     "lang": "EN",
     "updated": "2026-12-03",
-    "revision": 62,
+    "revision": 70,
     "nav_title": "Tactile sensor guide"
   },
   {
@@ -75,8 +75,8 @@
     "title": "XHAND1 Pro · In-Hand Object Rotation",
     "category": "research",
     "lang": "EN",
-    "updated": "2026-11-30",
-    "revision": 12,
+    "updated": "2026-12-14",
+    "revision": 14,
     "nav_title": "RL in-hand rotation (sim-to-real)"
   },
   {
