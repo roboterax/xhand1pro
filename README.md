@@ -11,7 +11,7 @@ XHAND1 Pro is a 21-DoF, fully backdrivable dexterous hand by RobotEra with full-
 - **21 active DoF, all backdrivable.** Every joint can be driven and back-driven, with 1000 Hz communication across all 21 joints.
 - **Full-palm tactile sensing.** 5 fingertip, 10 finger-pad and 3 palm sensors; 3-D force at the fingertips, 0.1–25 N range at 0.01 N resolution, and 10 mm non-contact proximity detection.
 - **Large workspace.** 160 mm maximum grasp diameter in a 0.884 kg hand.
-- **Ready for learning pipelines.** URDF for both hands, Isaac Lab tactile simulation support and pre-integrated MANUS teleoperation.
+- **Ready for learning pipelines.** URDF for both hands, open-source [tactile simulation](documents/simulation-en.md) for Isaac Sim / Isaac Lab and pre-integrated MANUS teleoperation.
 
 ## Specifications
 
@@ -52,6 +52,7 @@ XHAND1 Pro is a 21-DoF, fully backdrivable dexterous hand by RobotEra with full-
 | **FAQ** — tactile data, temperature thresholds, wiring, maintenance | [FAQ](documents/faq-en.md) | [常见问题](documents/faq.md) |
 | **Tactile sensor guide** — principle, sensor layout, data fields, 3-D force conversion | [Tactile Sensor Guide](documents/tactile-sensor-en.md) | [触觉传感器说明](documents/tactile-sensor.md) |
 | **Tactile sensor firmware update** — low-speed / high-speed compatibility, update steps, troubleshooting | [Firmware Update](documents/tactile-firmware-en.md) | [固件升级](documents/tactile-firmware.md) |
+| **Simulation & sim-to-real** — open-source tactile sensor simulation by Tashan (Isaac Sim), in-hand rotation sim-to-real, RL-assisted teleoperation | [Simulation](documents/simulation-en.md) | [仿真与 Sim-to-Real](documents/simulation.md) |
 | **RL in-hand rotation** — sim-to-real reinforcement learning case study | [In-Hand Object Rotation](documents/inhand-rotation-en.md) | [手内物体旋转](documents/inhand-rotation.md) |
 | **Flange & mounting drawings** — robot-arm adapters (Franka, UR, xArm, Realman, Unitree G1), shared by XHAND1 and XHAND1 Pro | [Drawings](documents/flange-drawings-en.md) · [ZIP](downloads/XHAND_flange_drawings.zip) | [法兰图纸](documents/flange-drawings.md) |
 
@@ -64,6 +65,16 @@ XHAND1 Pro is a 21-DoF, fully backdrivable dexterous hand by RobotEra with full-
 **RobotEra.** A 21-DoF XHAND1 Pro learns to keep a cylinder turning in the palm — trained with PPO across 20,480 domain-randomized environments in NVIDIA Isaac Sim, distilled into a student that uses only joint angles and five fingertip forces, and deployed **zero-shot** on the real hand: no camera, no fine-tuning, CPU-only at 20 Hz, 360° rotation for 2+ minutes and objects of Ø32–48 mm.
 
 [Case study & video](documents/inhand-rotation-en.md) · [中文](documents/inhand-rotation.md)
+
+<p><a href="documents/simulation-en.md#sim-to-real-in-hand-cylinder-rotation"><img src="media/simulation/rotate-objects.webp" alt="The same policy rotating a cylinder, a tapered cup, a large spray bottle, an irregular bottle, a deformable water bottle, and rotating with the palm facing down" width="620"></a></p>
+
+The same policy also turns cups, bottles and deformable objects, and keeps rotating with the palm facing down — [videos](documents/simulation-en.md#sim-to-real-in-hand-cylinder-rotation). **Code coming soon.**
+
+### RL-assisted teleoperation — steering in-hand rotation with a data glove
+
+<p><a href="documents/simulation-en.md#rl-assisted-teleoperation"><img src="media/simulation/rl-assisted-teleop.webp" alt="An operator wearing a data glove steers XHAND1 Pro to rotate a bottle in hand" width="200"></a></p>
+
+**RobotEra.** The operator gives only intent — direction, speed, stop — through a data glove, and a policy learned from the simulation-trained rotation experts generates all 21 finger motions. Commands that would drop the object are not executed. Running on XHAND1 Pro and on the RobotEra M7 humanoid. [Overview & video](documents/simulation-en.md#rl-assisted-teleoperation) · [中文](documents/simulation.md#强化学习辅助遥操作)
 
 XHAND1 Pro has also been used in cross-embodiment grasping research such as T(R,O) Grasp++ ([arXiv 2610.25410](https://arxiv.org/abs/2610.25410)); see the [XHAND research guide](https://roboterax.github.io/xhand1/pages/research-guide-en.html) for published work across the XHAND family.
 
